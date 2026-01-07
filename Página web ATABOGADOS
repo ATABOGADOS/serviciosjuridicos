@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ATABOGADOS | Firma Legal en Panamá</title>
+  <meta name="description" content="ATABOGADOS es una firma de abogados en Panamá que ofrece servicios legales y asesoría jurídica en línea." />
+  <style>
+    :root {
+      --primary: #c2185b;
+      --secondary: #8e1450;
+      --accent: #f48fb1;
+      --dark: #2b2b2b;
+      --light: #f9f9fb;
+    }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      background: var(--light);
+      color: var(--dark);
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 42px;
+    }
+    nav {
+      background: var(--secondary);
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: var(--accent);
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    h2 {
+      color: var(--primary);
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      border-top: 4px solid var(--primary);
+    }
+    .card h3 {
+      color: var(--secondary);
+    }
+    .cta {
+      background: linear-gradient(135deg, var(--secondary), var(--primary));
+      color: #fff;
+      text-align: center;
+      padding: 50px 20px;
+      border-radius: 16px;
+    }
+    .cta button {
+      background: #fff;
+      color: var(--primary);
+      border: none;
+      padding: 15px 30px;
+      font-size: 18px;
+      border-radius: 30px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    footer {
+      background: var(--secondary);
+      color: #fff;
+      text-align: center;
+      padding: 25px;
+      font-size: 14px;
+    }
+    .price {
+      font-size: 36px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="logo-atabogados.png" alt="Logo ATABOGADOS" style="max-width:180px; margin-bottom:15px;">
+  <h1>ATABOGADOS</h1>
+  <p>Asesoría Jurídica – República de Panamá</p>
+</header>
+
+<nav>
+  <a href="#nosotros">Nosotros</a>
+  <a href="#servicios">Servicios</a>
+  <a href="#asesoria">Asesoría en Línea</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="nosotros">
+  <h2>¿Quiénes Somos?</h2>
+  <p>ATABOGADOS es una firma legal comprometida con la ética, la excelencia jurídica y la defensa integral de los derechos de sus clientes en la República de Panamá.</p>
+</section>
+
+<section id="servicios">
+  <h2>Servicios Legales</h2>
+  <div class="services">
+    <div class="card"><h3>Derecho Civil</h3><p>Contratos, sucesiones, familia y obligaciones.</p></div>
+    <div class="card"><h3>Derecho Penal</h3><p>Defensa penal, denuncias y querellas.</p></div>
+    <div class="card"><h3>Derecho Laboral</h3><p>Despidos, prestaciones y procesos laborales.</p></div>
+    <div class="card"><h3>Derecho Comercial</h3><p>Sociedades, contratos y asesoría empresarial.</p></div>
+    <div class="card"><h3>Derecho Migratorio</h3><p>Visas y permisos de residencia.</p></div>
+    <div class="card"><h3>Derecho Inmobiliario</h3><p>Compra y venta de bienes raíces.</p></div>
+  </div>
+</section>
+
+<section id="asesoria" class="cta">
+  <h2>Asesoría Legal en Línea</h2>
+  <p class="price">USD $25.00</p>
+  <p>Consulta legal virtual de hasta 30 minutos.</p>
+  <button onclick="location.href='#pago'">Solicitar y Pagar</button>
+</section>
+
+<section id="pago">
+  <h2>Pago de Asesoría</h2>
+  <ul>
+    <li><strong>Yappy:</strong> 6364-2644</li>
+    <li><strong>Global Bank:</strong> Cuenta de Ahorros<br>N° 53332011170</li>
+  </ul>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>Email: contacto@atabogados.com</p>
+  <p>Panamá</p>
+</section>
+
+<footer>
+  <p>© 2026 ATABOGADOS. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>
